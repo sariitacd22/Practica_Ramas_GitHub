@@ -12,3 +12,5 @@ Cambios realizados desde la rama crespo.
 ## Rama Dominguez
 Cambios realizados desde la rama dominguez.
 Tercer commit c realizado en la rama Dominguez
+Segundo commit realizado en la rama Crespo.
+Primer commit realizado en la rama Sara.
